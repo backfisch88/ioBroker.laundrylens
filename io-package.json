@@ -1,8 +1,21 @@
 {
     "common": {
         "name": "laundrylens",
-        "version": "0.7.2",
+        "version": "0.7.3",
         "news": {
+            "0.7.3": {
+                "en": "Fix: dryer anti-crease phase caused false starts when the cycle did not end with a clean power drop.",
+                "de": "Fix: Der Knitterschutz des Trockners löste Fehlstarts aus, wenn der Zyklus nicht mit einem sauberen Leistungsabfall endete.",
+                "ru": "Исправлено: фаза защиты от сминания в сушилке вызывала ложные запуски, если цикл заканчивался без чёткого падения мощности.",
+                "pt": "Correção: a fase antivinco da secadora causava falsos inícios quando o ciclo não terminava com uma queda de potência clara.",
+                "nl": "Fix: de kreukbeveiliging van de droger gaf valse starts als de cyclus niet met een duidelijke vermogensdaling eindigde.",
+                "fr": "Correction : la phase anti-froissage du sèche-linge provoquait de faux démarrages quand le cycle ne finissait pas par une chute de puissance nette.",
+                "it": "Correzione: la fase antipiega dell'asciugatrice causava false partenze quando il ciclo non terminava con un calo di potenza netto.",
+                "es": "Corrección: la fase antiarrugas de la secadora provocaba falsos inicios cuando el ciclo no terminaba con una caída de potencia clara.",
+                "pl": "Poprawka: faza przeciwgniotąca suszarki powodowała fałszywe starty, gdy cykl nie kończył się wyraźnym spadkiem mocy.",
+                "uk": "Виправлено: фаза проти зминання в сушарці спричиняла хибні запуски, коли цикл закінчувався без чіткого падіння потужності.",
+                "zh-cn": "修复：烘干机的防皱阶段在周期未以明显的功率下降结束时会导致误启动。"
+            },
             "0.7.2": {
                 "en": "Changed: suggested settings only when cycles were split or very short, and not again for old cycles. New: delete button in the review list.",
                 "de": "Geändert: Empfohlene Einstellungen nur bei geteilten oder sehr kurzen Zyklen und nicht erneut für alte Zyklen. Neu: Löschen-Button in der Lernkontrolle.",
@@ -80,19 +93,6 @@
                 "pl": "Poprawka: kWh przy dzieleniu/przycinaniu cykli; komunikaty o błędach w panelu są przetłumaczone.",
                 "uk": "Виправлення: кВт·год при розділенні/обрізанні циклів; повідомлення про помилки в адмінці перекладено.",
                 "zh-cn": "修复：拆分/裁剪周期时的 kWh；管理界面的错误消息已翻译。"
-            },
-            "0.4.43": {
-                "en": "Changed: merge a cycle with the previous one via a single button (Cycles tab).",
-                "de": "Geändert: Zyklus per Knopf mit dem vorherigen zusammenführen (Tab Zyklen).",
-                "ru": "Изменено: объединение цикла с предыдущим одной кнопкой (вкладка «Циклы»).",
-                "pt": "Alterado: unir um ciclo com o anterior com um único botão (aba Ciclos).",
-                "nl": "Gewijzigd: een cyclus met de vorige samenvoegen met één knop (tab Cycli).",
-                "fr": "Modifié : fusionner un cycle avec le précédent d'un seul bouton (onglet Cycles).",
-                "it": "Modificato: unire un ciclo al precedente con un solo pulsante (scheda Cicli).",
-                "es": "Cambiado: fusionar un ciclo con el anterior con un solo botón (pestaña Ciclos).",
-                "pl": "Zmieniono: połączenie cyklu z poprzednim jednym przyciskiem (zakładka Cykle).",
-                "uk": "Змінено: об'єднання циклу з попереднім однією кнопкою (вкладка «Цикли»).",
-                "zh-cn": "变更：用一个按钮将周期与上一个周期合并（周期标签页）。"
             }
         },
         "titleLang": {
