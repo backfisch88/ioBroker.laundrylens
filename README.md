@@ -158,6 +158,10 @@ This also works inside the conditional `[...]` blocks: `[🌡️ Outside: {state
 
 ### **WORK IN PROGRESS**
 
+### 0.7.3 (2026-11-29)
+- Fix: dryer anti-crease phase caused false starts when the cycle did not end with a clean power drop (#90)
+- Changed: a new cycle lifts the anti-crease lock after 6 min of activity without a pause
+
 ### 0.7.2 (2026-11-28)
 - New: delete button in the review list
 - Changed: suggested settings only appear when cycles were split or very short, and no longer come back for old cycles
@@ -188,9 +192,6 @@ This also works inside the conditional `[...]` blocks: `[🌡️ Outside: {state
 ### 0.4.44 (2026-11-08)
 - Fix: kWh when splitting, trimming and merging cycles
 - Fix: admin error messages translated
-
-### 0.4.43 (2026-11-08)
-- Changed: merge with the previous cycle via one button
 
 Older changelog entries can be found in [CHANGELOG_OLD.md](CHANGELOG_OLD.md).
 
