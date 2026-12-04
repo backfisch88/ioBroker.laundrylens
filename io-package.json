@@ -4,30 +4,17 @@
         "version": "0.7.3",
         "news": {
             "0.7.3": {
-                "en": "Fix: dryer anti-crease phase caused false starts when the cycle did not end with a clean power drop.",
-                "de": "Fix: Der Knitterschutz des Trockners löste Fehlstarts aus, wenn der Zyklus nicht mit einem sauberen Leistungsabfall endete.",
-                "ru": "Исправлено: фаза защиты от сминания в сушилке вызывала ложные запуски, если цикл заканчивался без чёткого падения мощности.",
-                "pt": "Correção: a fase antivinco da secadora causava falsos inícios quando o ciclo não terminava com uma queda de potência clara.",
-                "nl": "Fix: de kreukbeveiliging van de droger gaf valse starts als de cyclus niet met een duidelijke vermogensdaling eindigde.",
-                "fr": "Correction : la phase anti-froissage du sèche-linge provoquait de faux démarrages quand le cycle ne finissait pas par une chute de puissance nette.",
-                "it": "Correzione: la fase antipiega dell'asciugatrice causava false partenze quando il ciclo non terminava con un calo di potenza netto.",
-                "es": "Corrección: la fase antiarrugas de la secadora provocaba falsos inicios cuando el ciclo no terminaba con una caída de potencia clara.",
-                "pl": "Poprawka: faza przeciwgniotąca suszarki powodowała fałszywe starty, gdy cykl nie kończył się wyraźnym spadkiem mocy.",
-                "uk": "Виправлено: фаза проти зминання в сушарці спричиняла хибні запуски, коли цикл закінчувався без чіткого падіння потужності.",
-                "zh-cn": "修复：烘干机的防皱阶段在周期未以明显的功率下降结束时会导致误启动。"
-            },
-            "0.7.2": {
-                "en": "Changed: suggested settings only when cycles were split or very short, and not again for old cycles. New: delete button in the review list.",
-                "de": "Geändert: Empfohlene Einstellungen nur bei geteilten oder sehr kurzen Zyklen und nicht erneut für alte Zyklen. Neu: Löschen-Button in der Lernkontrolle.",
-                "ru": "Изменено: рекомендуемые настройки только при разделённых или очень коротких циклах и не повторно для старых циклов. Новое: кнопка удаления в списке проверки.",
-                "pt": "Alterado: configurações sugeridas só para ciclos divididos ou muito curtos, e não de novo para ciclos antigos. Novo: botão de excluir na lista de revisão.",
-                "nl": "Gewijzigd: voorgestelde instellingen alleen bij gesplitste of zeer korte cycli, en niet opnieuw voor oude cycli. Nieuw: verwijderknop in de controlelijst.",
-                "fr": "Modifié : réglages suggérés seulement pour les cycles divisés ou très courts, et plus pour les anciens cycles. Nouveau : bouton de suppression dans la liste de contrôle.",
-                "it": "Modificato: impostazioni consigliate solo per cicli divisi o molto brevi, e non di nuovo per i cicli vecchi. Nuovo: pulsante di eliminazione nell'elenco di controllo.",
-                "es": "Cambiado: ajustes sugeridos solo con ciclos divididos o muy cortos, y no de nuevo para ciclos antiguos. Nuevo: botón de eliminar en la lista de revisión.",
-                "pl": "Zmieniono: sugerowane ustawienia tylko przy podzielonych lub bardzo krótkich cyklach i nie ponownie dla starych cykli. Nowe: przycisk usuwania na liście kontroli.",
-                "uk": "Змінено: рекомендовані налаштування лише при розділених або дуже коротких циклах і не повторно для старих циклів. Нове: кнопка видалення у списку перевірки.",
-                "zh-cn": "变更：仅在周期被拆分或非常短时才给出建议设置，且不再为旧周期重复提示。 新增：审核列表中的删除按钮。"
+                "en": "Fix: dryer anti-crease phase caused false starts when the cycle did not end with a clean power drop. Changed: suggested settings only when cycles were split or very short, and not again for old cycles. New: delete button in the review list.",
+                "de": "Fix: Der Knitterschutz des Trockners löste Fehlstarts aus, wenn der Zyklus nicht mit einem sauberen Leistungsabfall endete. Geändert: Empfohlene Einstellungen nur bei geteilten oder sehr kurzen Zyklen und nicht erneut für alte Zyklen. Neu: Löschen-Button in der Lernkontrolle.",
+                "ru": "Исправлено: фаза защиты от сминания в сушилке вызывала ложные запуски, если цикл заканчивался без чёткого падения мощности. Изменено: рекомендуемые настройки только при разделённых или очень коротких циклах и не повторно для старых циклов. Новое: кнопка удаления в списке проверки.",
+                "pt": "Correção: a fase antivinco da secadora causava falsos inícios quando o ciclo não terminava com uma queda de potência clara. Alterado: configurações sugeridas só para ciclos divididos ou muito curtos, e não de novo para ciclos antigos. Novo: botão de excluir na lista de revisão.",
+                "nl": "Fix: de kreukbeveiliging van de droger gaf valse starts als de cyclus niet met een duidelijke vermogensdaling eindigde. Gewijzigd: voorgestelde instellingen alleen bij gesplitste of zeer korte cycli, en niet opnieuw voor oude cycli. Nieuw: verwijderknop in de controlelijst.",
+                "fr": "Correction : la phase anti-froissage du sèche-linge provoquait de faux démarrages quand le cycle ne finissait pas par une chute de puissance nette. Modifié : réglages suggérés seulement pour les cycles divisés ou très courts, et plus pour les anciens cycles. Nouveau : bouton de suppression dans la liste de contrôle.",
+                "it": "Correzione: la fase antipiega dell'asciugatrice causava false partenze quando il ciclo non terminava con un calo di potenza netto. Modificato: impostazioni consigliate solo per cicli divisi o molto brevi, e non di nuovo per i cicli vecchi. Nuovo: pulsante di eliminazione nell'elenco di controllo.",
+                "es": "Corrección: la fase antiarrugas de la secadora provocaba falsos inicios cuando el ciclo no terminaba con una caída de potencia clara. Cambiado: ajustes sugeridos solo con ciclos divididos o muy cortos, y no de nuevo para ciclos antiguos. Nuevo: botón de eliminar en la lista de revisión.",
+                "pl": "Poprawka: faza przeciwgniotąca suszarki powodowała fałszywe starty, gdy cykl nie kończył się wyraźnym spadkiem mocy. Zmieniono: sugerowane ustawienia tylko przy podzielonych lub bardzo krótkich cyklach i nie ponownie dla starych cykli. Nowe: przycisk usuwania na liście kontroli.",
+                "uk": "Виправлено: фаза проти зминання в сушарці спричиняла хибні запуски, коли цикл закінчувався без чіткого падіння потужності. Змінено: рекомендовані налаштування лише при розділених або дуже коротких циклах і не повторно для старих циклів. Нове: кнопка видалення у списку перевірки.",
+                "zh-cn": "修复：烘干机的防皱阶段在周期未以明显的功率下降结束时会导致误启动。 变更：仅在周期被拆分或非常短时才给出建议设置，且不再为旧周期重复提示。 新增：审核列表中的删除按钮。"
             },
             "0.7.1": {
                 "en": "New: optional end power threshold per device. Fix: recipient \"All (broadcast)\" showed an empty field.",
