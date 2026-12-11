@@ -13,7 +13,7 @@
         "@emotion/react": "^11.14.0",
         "@emotion/styled": "^11.14.1",
         "@iobroker/types": "^7.2.5",
-        "@iobroker/types-vis-2": "~2.20.11",
+        "@iobroker/types-vis-2": "~2.20.15",
         "@module-federation/vite": "^1.25.1",
         "@mui/material": "^9.5.0",
         "@types/react": "^19.3.3",
