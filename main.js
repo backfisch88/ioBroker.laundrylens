@@ -274,11 +274,7 @@ class WashdataAdapter extends utils.Adapter {
     // points need it available as soon as the first status update comes in.
     await loadNotifTranslations(this);
 
-    await this.setObjectNotExistsAsync("files", {
-      type: "meta",
-      common: { name: "LaundryLens files", type: "meta.folder" },
-      native: {},
-    });
+    await this._ensureFilesFolder();
 
     // Auto-generate deviceId if not set - einmalig speichern
     if (!this.config.deviceId || this.config.deviceId.trim() === "") {
@@ -2724,6 +2720,30 @@ class WashdataAdapter extends utils.Adapter {
         },
         native: {},
       });
+    }
+  }
+
+  /**
+   * Creates the meta object that holds the files of this instance (profiles, cycle history, traces and the
+   * notification settings of every device), or makes an existing one a "meta.user" folder.
+   *
+   * `iobroker backup` takes the files of meta objects of type "meta.user" only, and so does everything built on it:
+   * backitup and the migration of the databases with `iobroker setup custom`. With "meta.folder" the files were
+   * neither backed up nor migrated.
+   */
+  async _ensureFilesFolder() {
+    const folder = await this.getObjectAsync("files");
+    if (!folder) {
+      await this.setObjectNotExistsAsync("files", {
+        type: "meta",
+        common: { name: "LaundryLens files", type: "meta.user" },
+        native: {},
+      });
+    } else if (folder.common?.type !== "meta.user") {
+      await this.extendObjectAsync("files", { common: { type: "meta.user" } });
+      this.log.info(
+        `${this.namespace}.files is now a "meta.user" folder, so backups include the learned programs and cycles`,
+      );
     }
   }
 
