@@ -1371,7 +1371,11 @@ class WashdataAdapter extends utils.Adapter {
 
           // The notification settings of the export, for the device it is imported into
           let importedNotify = false;
-          if (data.notify && typeof data.notify === "object") {
+          if (
+            data.notify &&
+            typeof data.notify === "object" &&
+            !Array.isArray(data.notify)
+          ) {
             await this.writeFileAsync(
               `laundrylens.${this.instance}.files`,
               `notify_${mgr.config.deviceId}.json`,

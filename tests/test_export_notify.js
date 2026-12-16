@@ -135,4 +135,22 @@ describe("export and import of the notification settings", () => {
       NOTIFY,
     );
   });
+
+  it("ignores notification settings that are not an object", async () => {
+    for (const notify of [[{ adapter: "telegram.0" }], "telegram.0", 1, null]) {
+      const adapter = loadAdapter();
+      adapter.managers = { dryer: fakeManager("dryer") };
+      adapter.files[`${FOLDER}/notify_dryer.json`] = JSON.stringify(NOTIFY);
+      const reply = await send(adapter, "importConfig", {
+        deviceId: "dryer",
+        data: { deviceId: "dryer", profiles: [], notify },
+      });
+      assert.strictEqual(reply.ok, true);
+      assert.strictEqual(reply.importedNotify, false, JSON.stringify(notify));
+      assert.deepStrictEqual(
+        JSON.parse(adapter.files[`${FOLDER}/notify_dryer.json`]),
+        NOTIFY,
+      );
+    }
+  });
 });
