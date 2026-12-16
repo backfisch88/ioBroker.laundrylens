@@ -157,6 +157,7 @@ This also works inside the conditional `[...]` blocks: `[🌡️ Outside: {state
 ## Changelog
 
 ### **WORK IN PROGRESS**
+- Fix: backups did not include the learned programs, the cycle history and the notification settings, and a migration of the databases lost them: their folder `laundrylens.<n>.files` is now of type `meta.user`
 
 ### 0.7.3 (2026-11-29)
 - Fix: dryer anti-crease phase caused false starts when the cycle did not end with a clean power drop (#90)
