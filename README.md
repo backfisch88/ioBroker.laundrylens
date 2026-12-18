@@ -157,8 +157,10 @@ This also works inside the conditional `[...]` blocks: `[🌡️ Outside: {state
 ## Changelog
 
 ### **WORK IN PROGRESS**
-- Fix: backups did not include the learned programs, the cycle history with its traces and the notification settings, and a migration of the databases lost them: their folder `laundrylens.<n>.files` is now of type `meta.user` (#132)
-- New: the export includes the notification settings of the device, and the import restores them (an export without notification settings keeps those of the device) (#132)
+
+### 0.7.5 (2026-12-18)
+- Fix: backups did not include the learned programs, the cycle history with its traces and the notification settings, and a migration of the databases lost them by [Brainbug01](https://github.com/Brainbug01) ([#133](https://github.com/backfisch88/ioBroker.laundrylens/pull/133))
+- New: the export includes the notification settings of the device, and the import restores them by [Brainbug01](https://github.com/Brainbug01) ([#133](https://github.com/backfisch88/ioBroker.laundrylens/pull/133))
 
 ### 0.7.4 (2026-12-18)
 - Maintenance: updated dev dependencies
@@ -188,11 +190,6 @@ This also works inside the conditional `[...]` blocks: `[🌡️ Outside: {state
 - Fix: renamed device kept the old name in its channel object (by GermanBluefox, [#66](https://github.com/backfisch88/ioBroker.laundrylens/pull/66))
 - Fix: `lastCycle` and `lastCycleProgram` after a correction (by GermanBluefox, [#66](https://github.com/backfisch88/ioBroker.laundrylens/pull/66))
 - Fix: some admin tab messages were always German
-
-### 0.5.0 (2026-11-12)
-- New: light/dark theme in the admin tab
-- Changed: SVG icons instead of emoji, new adapter icon
-- Fix: programs table on small screens
 
 Older changelog entries can be found in [CHANGELOG_OLD.md](CHANGELOG_OLD.md).
 
