@@ -130,6 +130,8 @@
     "Power curve": "Крива потужності",
     "Power level from which the device is considered running. Recommended: 10W for all device types": "Рівень потужності, з якого пристрій вважається працюючим. Рекомендовано: 10 Вт для всіх типів пристроїв",
     "Power sensor (watt)": "Датчик потужності (Ват)",
+    "Switch-off data point": "Точка даних вимкнення",
+    "Optional. Set to false when a cycle ends, for example to switch off the plug of a charger": "Необов'язково. Встановлюється в false після завершення циклу, наприклад щоб вимкнути розетку зарядного пристрою",
     "Power-on threshold (W)": "Поріг увімкнення (Вт)",
     "End power threshold (W)": "Поріг вимкнення (Вт)",
     "Optional. A running cycle ends when the power stays at or below this level for the off delay. Leave empty to use the power-on threshold. Example: 0 W for a dishwasher that draws a few watts in quiet phases. A sensor that never reaches this level ends the cycle late": "Необов'язково. Поточний цикл завершується, якщо потужність протягом затримки вимкнення залишається на цьому рівні або нижче. Залиште порожнім, щоб використовувати поріг увімкнення. Приклад: 0 Вт для посудомийної машини, яка в тихих фазах споживає кілька ват. Датчик, який ніколи не досягає цього рівня, завершує цикл із запізненням",

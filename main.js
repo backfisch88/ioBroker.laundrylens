@@ -149,6 +149,8 @@ class WashdataAdapter extends utils.Adapter {
       deviceId: src.deviceId,
       deviceType: src.deviceType || "washing_machine",
       powerId: src.powerId,
+      // Optional: set to false when a cycle ends (e.g. to switch off the plug of a charger)
+      switchId: typeof src.switchId === "string" ? src.switchId.trim() : "",
       powerThreshold:
         src.powerThreshold !== undefined &&
         src.powerThreshold !== null &&
@@ -1952,8 +1954,35 @@ class WashdataAdapter extends utils.Adapter {
       await this._updateOverrideStates(deviceId, mgrPh);
     }
 
+    await this._switchOffAfterCycle(deviceId, cycle);
+
     // Send notification
     await this._sendNotification(deviceId, cycle);
+  }
+
+  /**
+   * Writes false to the switch data point of the device when a cycle has ended,
+   * e.g. to switch off the plug of a charger. Cycles that were too short to count
+   * (status "interrupted") don't switch anything off.
+   *
+   * @param {string} deviceId  – device
+   * @param {object} cycle  – the finished cycle
+   */
+  async _switchOffAfterCycle(deviceId, cycle) {
+    const devCfg = this._getDeviceConfig().find((d) => d.deviceId === deviceId);
+    if (!devCfg || !devCfg.switchId || cycle.status !== "completed") {
+      return;
+    }
+    try {
+      await this.setForeignStateAsync(devCfg.switchId, false, false);
+      this.log.info(
+        `${devCfg.name}: cycle ended, ${devCfg.switchId} set to false`,
+      );
+    } catch (e) {
+      this.log.warn(
+        `${devCfg.name}: could not switch off ${devCfg.switchId}: ${e.message}`,
+      );
+    }
   }
 
   async _sendUpdateNotification(
