@@ -274,9 +274,12 @@ class WashdataAdapter extends utils.Adapter {
     // points need it available as soon as the first status update comes in.
     await loadNotifTranslations(this);
 
+    // "meta.user", because `iobroker backup` (and with it backitup and the migration of the databases with
+    // `iobroker setup custom`) only takes the files of meta objects of that type. js-controller changes an existing
+    // "meta.folder" of an older version itself when the instance starts, from instanceObjects in io-package.json.
     await this.setObjectNotExistsAsync("files", {
       type: "meta",
-      common: { name: "LaundryLens files", type: "meta.folder" },
+      common: { name: "LaundryLens files", type: "meta.user" },
       native: {},
     });
 
@@ -1366,6 +1369,21 @@ class WashdataAdapter extends utils.Adapter {
             importedTraces = Object.keys(data.traces).length;
           }
 
+          // The notification settings of the export, for the device it is imported into
+          let importedNotify = false;
+          if (
+            data.notify &&
+            typeof data.notify === "object" &&
+            !Array.isArray(data.notify)
+          ) {
+            await this.writeFileAsync(
+              `laundrylens.${this.instance}.files`,
+              `notify_${mgr.config.deviceId}.json`,
+              JSON.stringify(data.notify, null, 2),
+            );
+            importedNotify = true;
+          }
+
           // Imported data can add profiles and/or replace cycleHistory
           // wholesale - same as any other action that changes either.
           await this._updateOverrideStates(obj.message.deviceId, mgr);
@@ -1376,6 +1394,7 @@ class WashdataAdapter extends utils.Adapter {
             imported: data.profiles.length,
             importedCycles,
             importedTraces,
+            importedNotify,
           });
           break;
         }
@@ -1385,6 +1404,17 @@ class WashdataAdapter extends utils.Adapter {
           if (!mgr) {
             return respond({ error: "Device not found" });
           }
+          // The notification settings are a file of their own, which does not exist before they are saved
+          let notify = null;
+          try {
+            const raw = await this.readFileAsync(
+              `laundrylens.${this.instance}.files`,
+              `notify_${mgr.config.deviceId}.json`,
+            );
+            notify = raw && raw.file ? JSON.parse(raw.file) : null;
+          } catch {
+            notify = null;
+          }
           respond({
             ok: true,
             export: {
@@ -1393,6 +1423,7 @@ class WashdataAdapter extends utils.Adapter {
               cycles: mgr.getCycleHistory(),
               traces: mgr.traceStore.traces,
               currentProgram: mgr.currentProgram || null,
+              notify,
               formatVersion: 2,
               exportedAt: new Date().toISOString(),
             },
