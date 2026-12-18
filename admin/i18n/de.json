@@ -130,6 +130,8 @@
     "Power curve": "Leistungskurve",
     "Power level from which the device is considered running. Recommended: 10W for all device types": "Ab wann gilt das Gerät als eingeschaltet. Empfehlung: 10W für alle Geräte",
     "Power sensor (watt)": "Leistungs-Sensor (Watt)",
+    "Switch-off data point": "Ausschalt-Datenpunkt",
+    "Optional. Set to false when a cycle ends, for example to switch off the plug of a charger": "Optional. Wird auf false gesetzt, wenn ein Zyklus endet, zum Beispiel um die Steckdose eines Ladegeräts auszuschalten",
     "Power-on threshold (W)": "Einschalt-Schwelle (W)",
     "End power threshold (W)": "Ausschalt-Schwelle (W)",
     "Optional. A running cycle ends when the power stays at or below this level for the off delay. Leave empty to use the power-on threshold. Example: 0 W for a dishwasher that draws a few watts in quiet phases. A sensor that never reaches this level ends the cycle late": "Optional. Ein laufender Zyklus endet, wenn die Leistung für die Ausschaltverzögerung auf oder unter diesem Wert bleibt. Leer lassen, um die Einschalt-Schwelle zu verwenden. Beispiel: 0 W bei einem Geschirrspüler, der in ruhigen Phasen einige Watt zieht. Ein Sensor, der diesen Wert nie erreicht, beendet den Zyklus spät",

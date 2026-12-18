@@ -130,6 +130,8 @@
     "Power curve": "Curva di potenza",
     "Power level from which the device is considered running. Recommended: 10W for all device types": "Livello di potenza a partire dal quale il dispositivo è considerato in funzione. Consigliato: 10W per tutti i tipi di dispositivo",
     "Power sensor (watt)": "Sensore di potenza (watt)",
+    "Switch-off data point": "Punto dati di spegnimento",
+    "Optional. Set to false when a cycle ends, for example to switch off the plug of a charger": "Facoltativo. Impostato su false alla fine di un ciclo, ad esempio per spegnere la presa di un caricabatterie",
     "Power-on threshold (W)": "Soglia di accensione (W)",
     "End power threshold (W)": "Soglia di spegnimento (W)",
     "Optional. A running cycle ends when the power stays at or below this level for the off delay. Leave empty to use the power-on threshold. Example: 0 W for a dishwasher that draws a few watts in quiet phases. A sensor that never reaches this level ends the cycle late": "Facoltativo. Un ciclo in corso termina quando la potenza resta a questo livello o al di sotto per il ritardo di spegnimento. Lasciare vuoto per usare la soglia di accensione. Esempio: 0 W per una lavastoviglie che consuma pochi watt nelle fasi tranquille. Un sensore che non raggiunge mai questo livello termina il ciclo in ritardo",

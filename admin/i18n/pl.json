@@ -130,6 +130,8 @@
     "Power curve": "Krzywa mocy",
     "Power level from which the device is considered running. Recommended: 10W for all device types": "Poziom mocy, od którego urządzenie uznaje się za działające. Zalecane: 10W dla wszystkich typów urządzeń",
     "Power sensor (watt)": "Czujnik mocy (wat)",
+    "Switch-off data point": "Punkt danych wyłączenia",
+    "Optional. Set to false when a cycle ends, for example to switch off the plug of a charger": "Opcjonalnie. Ustawiany na false po zakończeniu cyklu, na przykład aby wyłączyć gniazdko ładowarki",
     "Power-on threshold (W)": "Próg włączenia (W)",
     "End power threshold (W)": "Próg wyłączenia (W)",
     "Optional. A running cycle ends when the power stays at or below this level for the off delay. Leave empty to use the power-on threshold. Example: 0 W for a dishwasher that draws a few watts in quiet phases. A sensor that never reaches this level ends the cycle late": "Opcjonalnie. Trwający cykl kończy się, gdy moc przez czas opóźnienia wyłączenia pozostaje na tym poziomie lub poniżej. Pozostaw puste, aby użyć progu włączenia. Przykład: 0 W dla zmywarki, która w spokojnych fazach pobiera kilka watów. Czujnik, który nigdy nie osiąga tego poziomu, kończy cykl z opóźnieniem",

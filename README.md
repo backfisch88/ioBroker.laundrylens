@@ -58,6 +58,7 @@ Each instance has the following settings:
 | Device name | Display name for this device |
 | Device type | `washing_machine`, `dishwasher`, `dryer`, `washer_dryer` or `washer_dishwasher` (affects phase detection logic, see [One plug for two machines](#one-plug-for-a-washing-machine-and-a-dishwasher)) |
 | Power sensor (W) | ioBroker data point providing watt values |
+| Switch-off data point | Optional. Set to `false` when a cycle ends, for example to switch off the plug of a vacuum cleaner charger. Cycles shorter than 2 minutes don't switch anything off. Switch the plug on again yourself, the next cycle starts when power flows |
 | Power threshold (W) | Minimum wattage to consider the device as running |
 | End power threshold (W) | Optional. A running cycle ends only when the power stays at or below this level for the off delay, for example 0 W for a dishwasher that draws a few watts in quiet phases. Empty = same as the power threshold |
 | Off delay (min) | Time to wait after power drops before ending the cycle |
@@ -157,6 +158,7 @@ This also works inside the conditional `[...]` blocks: `[🌡️ Outside: {state
 ## Changelog
 
 ### **WORK IN PROGRESS**
+- New: optional switch-off data point per device, set to false when a cycle ends (for example to switch off the plug of a charger)
 
 ### 0.7.5 (2026-12-18)
 - Fix: backups did not include the learned programs, the cycle history with its traces and the notification settings, and a migration of the databases lost them by [Brainbug01](https://github.com/Brainbug01) ([#133](https://github.com/backfisch88/ioBroker.laundrylens/pull/133))

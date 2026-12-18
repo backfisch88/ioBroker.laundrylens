@@ -130,6 +130,8 @@
     "Power curve": "Curva de potencia",
     "Power level from which the device is considered running. Recommended: 10W for all device types": "Nivel de potencia a partir del cual el dispositivo se considera en funcionamiento. Recomendado: 10W para todos los tipos de dispositivo",
     "Power sensor (watt)": "Sensor de potencia (vatios)",
+    "Switch-off data point": "Punto de datos de apagado",
+    "Optional. Set to false when a cycle ends, for example to switch off the plug of a charger": "Opcional. Se pone en false cuando termina un ciclo, por ejemplo para apagar el enchufe de un cargador",
     "Power-on threshold (W)": "Umbral de encendido (W)",
     "End power threshold (W)": "Umbral de apagado (W)",
     "Optional. A running cycle ends when the power stays at or below this level for the off delay. Leave empty to use the power-on threshold. Example: 0 W for a dishwasher that draws a few watts in quiet phases. A sensor that never reaches this level ends the cycle late": "Opcional. Un ciclo en curso termina cuando la potencia se mantiene en este valor o por debajo durante el retardo de apagado. Déjalo vacío para usar el umbral de encendido. Ejemplo: 0 W para un lavavajillas que consume unos vatios en fases tranquilas. Un sensor que nunca alcanza este valor termina el ciclo tarde",

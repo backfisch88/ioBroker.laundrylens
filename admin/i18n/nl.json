@@ -130,6 +130,8 @@
     "Power curve": "Vermogenscurve",
     "Power level from which the device is considered running. Recommended: 10W for all device types": "Vermogensniveau vanaf waar het apparaat als actief wordt beschouwd. Aanbevolen: 10W voor alle apparaattypen",
     "Power sensor (watt)": "Vermogenssensor (watt)",
+    "Switch-off data point": "Datapunt voor uitschakelen",
+    "Optional. Set to false when a cycle ends, for example to switch off the plug of a charger": "Optioneel. Wordt op false gezet als een cyclus eindigt, bijvoorbeeld om het stopcontact van een lader uit te schakelen",
     "Power-on threshold (W)": "Inschakeldrempel (W)",
     "End power threshold (W)": "Uitschakeldrempel (W)",
     "Optional. A running cycle ends when the power stays at or below this level for the off delay. Leave empty to use the power-on threshold. Example: 0 W for a dishwasher that draws a few watts in quiet phases. A sensor that never reaches this level ends the cycle late": "Optioneel. Een lopende cyclus eindigt wanneer het vermogen gedurende de uitschakelvertraging op of onder dit niveau blijft. Leeg laten om de inschakeldrempel te gebruiken. Voorbeeld: 0 W voor een vaatwasser die in rustige fasen enkele watts verbruikt. Een sensor die dit niveau nooit bereikt, beëindigt de cyclus laat",

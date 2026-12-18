@@ -60,6 +60,16 @@
             "lg": 6,
             "xl": 6
         },
+        "switchId": {
+            "type": "objectId",
+            "label": "Switch-off data point",
+            "help": "Optional. Set to false when a cycle ends, for example to switch off the plug of a charger",
+            "xs": 12,
+            "sm": 12,
+            "md": 12,
+            "lg": 6,
+            "xl": 6
+        },
         "_sep1": {
             "type": "divider",
             "xs": 12,
