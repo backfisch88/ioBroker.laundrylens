@@ -1,8 +1,21 @@
 {
     "common": {
         "name": "laundrylens",
-        "version": "0.7.4",
+        "version": "0.7.5",
         "news": {
+            "0.7.5": {
+                "en": "Fix: backups now include the learned programs, cycle history and notification settings. New: export and import include the notification settings.",
+                "de": "Fix: Backups enthalten jetzt die gelernten Programme, die Zyklus-Historie und die Benachrichtigungen. Neu: Export und Import enthalten die Benachrichtigungen.",
+                "ru": "Исправлено: резервные копии теперь содержат выученные программы, историю циклов и настройки уведомлений. Новое: экспорт и импорт включают настройки уведомлений.",
+                "pt": "Correção: os backups agora incluem os programas aprendidos, o histórico de ciclos e as notificações. Novo: exportação e importação incluem as notificações.",
+                "nl": "Fix: back-ups bevatten nu de geleerde programma's, de cyclusgeschiedenis en de meldingen. Nieuw: export en import bevatten de meldingen.",
+                "fr": "Correction : les sauvegardes incluent maintenant les programmes appris, l'historique des cycles et les notifications. Nouveau : l'export et l'import incluent les notifications.",
+                "it": "Correzione: i backup ora includono i programmi appresi, la cronologia dei cicli e le notifiche. Nuovo: esportazione e importazione includono le notifiche.",
+                "es": "Corrección: las copias de seguridad ahora incluyen los programas aprendidos, el historial de ciclos y las notificaciones. Nuevo: la exportación y la importación incluyen las notificaciones.",
+                "pl": "Poprawka: kopie zapasowe zawierają teraz nauczone programy, historię cykli i powiadomienia. Nowe: eksport i import obejmują powiadomienia.",
+                "uk": "Виправлено: резервні копії тепер містять вивчені програми, історію циклів і сповіщення. Нове: експорт та імпорт включають сповіщення.",
+                "zh-cn": "修复：备份现在包含已学习的程序、周期历史和通知设置。 新增：导出和导入包含通知设置。"
+            },
             "0.7.4": {
                 "en": "Maintenance: updated dev dependencies.",
                 "de": "Wartung: Entwicklungsabhängigkeiten aktualisiert.",
@@ -80,19 +93,6 @@
                 "pl": "Nowe: jasny/ciemny motyw (zgodny z ioBroker Admin), ikony SVG zamiast emoji, przezroczysta ikona adaptera, lepsze tabele na telefonie.",
                 "uk": "Нове: світла/темна тема (як в ioBroker Admin), SVG-іконки замість емодзі, прозора іконка адаптера, кращі таблиці на телефоні.",
                 "zh-cn": "新增：浅色/深色主题（跟随 ioBroker Admin）、SVG 图标取代表情符号、透明适配器图标、改进手机端表格。"
-            },
-            "0.4.44": {
-                "en": "Fix: kWh when splitting/trimming cycles; admin error messages are translated.",
-                "de": "Fix: kWh beim Teilen/Kürzen von Zyklen; Fehlermeldungen im Admin sind übersetzt.",
-                "ru": "Исправление: кВт·ч при разделении/обрезке циклов; сообщения об ошибках в админке переведены.",
-                "pt": "Correção: kWh ao dividir/cortar ciclos; mensagens de erro da administração traduzidas.",
-                "nl": "Fix: kWh bij splitsen/bijsnijden van cycli; foutmeldingen in de admin zijn vertaald.",
-                "fr": "Correction : kWh lors de la division/du recadrage des cycles ; messages d'erreur de l'admin traduits.",
-                "it": "Correzione: kWh nella divisione/ritaglio dei cicli; messaggi di errore dell'admin tradotti.",
-                "es": "Corrección: kWh al dividir/recortar ciclos; mensajes de error de la administración traducidos.",
-                "pl": "Poprawka: kWh przy dzieleniu/przycinaniu cykli; komunikaty o błędach w panelu są przetłumaczone.",
-                "uk": "Виправлення: кВт·год при розділенні/обрізанні циклів; повідомлення про помилки в адмінці перекладено.",
-                "zh-cn": "修复：拆分/裁剪周期时的 kWh；管理界面的错误消息已翻译。"
             }
         },
         "titleLang": {

@@ -2,6 +2,11 @@
 
 Older versions, moved out of README.md. The README keeps the latest 7.
 
+### 0.5.0 (2026-11-12)
+- New: light/dark theme in the admin tab
+- Changed: SVG icons instead of emoji, new adapter icon
+- Fix: programs table on small screens
+
 ### 0.4.44 (2026-11-08)
 - Fix: kWh when splitting, trimming and merging cycles
 - Fix: admin error messages translated
