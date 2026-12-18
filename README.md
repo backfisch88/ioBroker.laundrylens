@@ -158,6 +158,9 @@ This also works inside the conditional `[...]` blocks: `[🌡️ Outside: {state
 
 ### **WORK IN PROGRESS**
 
+### 0.7.4 (2026-12-18)
+- Maintenance: updated dev dependencies
+
 ### 0.7.3 (2026-11-29)
 - Fix: dryer anti-crease phase caused false starts when the cycle did not end with a clean power drop (#90)
 - Changed: a new cycle lifts the anti-crease lock after 6 min of activity without a pause
@@ -188,10 +191,6 @@ This also works inside the conditional `[...]` blocks: `[🌡️ Outside: {state
 - New: light/dark theme in the admin tab
 - Changed: SVG icons instead of emoji, new adapter icon
 - Fix: programs table on small screens
-
-### 0.4.44 (2026-11-08)
-- Fix: kWh when splitting, trimming and merging cycles
-- Fix: admin error messages translated
 
 Older changelog entries can be found in [CHANGELOG_OLD.md](CHANGELOG_OLD.md).
 

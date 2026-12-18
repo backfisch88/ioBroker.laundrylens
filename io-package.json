@@ -1,8 +1,21 @@
 {
     "common": {
         "name": "laundrylens",
-        "version": "0.7.3",
+        "version": "0.7.4",
         "news": {
+            "0.7.4": {
+                "en": "Maintenance: updated dev dependencies.",
+                "de": "Wartung: Entwicklungsabhängigkeiten aktualisiert.",
+                "ru": "Обслуживание: обновлены зависимости для разработки.",
+                "pt": "Manutenção: dependências de desenvolvimento atualizadas.",
+                "nl": "Onderhoud: ontwikkelafhankelijkheden bijgewerkt.",
+                "fr": "Maintenance : dépendances de développement mises à jour.",
+                "it": "Manutenzione: dipendenze di sviluppo aggiornate.",
+                "es": "Mantenimiento: dependencias de desarrollo actualizadas.",
+                "pl": "Konserwacja: zaktualizowano zależności deweloperskie.",
+                "uk": "Обслуговування: оновлено залежності для розробки.",
+                "zh-cn": "维护：更新开发依赖项。"
+            },
             "0.7.3": {
                 "en": "Fix: dryer anti-crease phase caused false starts when the cycle did not end with a clean power drop. Changed: suggested settings only when cycles were split or very short, and not again for old cycles. New: delete button in the review list.",
                 "de": "Fix: Der Knitterschutz des Trockners löste Fehlstarts aus, wenn der Zyklus nicht mit einem sauberen Leistungsabfall endete. Geändert: Empfohlene Einstellungen nur bei geteilten oder sehr kurzen Zyklen und nicht erneut für alte Zyklen. Neu: Löschen-Button in der Lernkontrolle.",
