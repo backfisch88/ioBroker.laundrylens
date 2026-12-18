@@ -2,6 +2,10 @@
 
 Older versions, moved out of README.md. The README keeps the latest 7.
 
+### 0.4.44 (2026-11-08)
+- Fix: kWh when splitting, trimming and merging cycles
+- Fix: admin error messages translated
+
 ### 0.4.43 (2026-11-08)
 - Changed: merge with the previous cycle via one button
 
