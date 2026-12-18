@@ -252,7 +252,7 @@
             "type": "meta",
             "common": {
                 "name": "LaundryLens files",
-                "type": "meta.folder"
+                "type": "meta.user"
             },
             "native": {}
         }

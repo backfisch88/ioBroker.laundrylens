@@ -157,6 +157,8 @@ This also works inside the conditional `[...]` blocks: `[🌡️ Outside: {state
 ## Changelog
 
 ### **WORK IN PROGRESS**
+- Fix: backups did not include the learned programs, the cycle history with its traces and the notification settings, and a migration of the databases lost them: their folder `laundrylens.<n>.files` is now of type `meta.user` (#132)
+- New: the export includes the notification settings of the device, and the import restores them (an export without notification settings keeps those of the device) (#132)
 
 ### 0.7.4 (2026-12-18)
 - Maintenance: updated dev dependencies
