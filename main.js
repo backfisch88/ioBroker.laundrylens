@@ -219,6 +219,22 @@ class WashdataAdapter extends utils.Adapter {
         src.matchThreshold !== ""
           ? Number(src.matchThreshold)
           : 55,
+      // Own phases of a device of type "other": [{ from: watts, name }], by power
+      phases: Array.isArray(src.phases)
+        ? src.phases
+            .filter(
+              (ph) =>
+                ph &&
+                typeof ph.name === "string" &&
+                ph.name.trim() &&
+                ph.from !== "" &&
+                ph.from !== null &&
+                ph.from !== undefined &&
+                Number.isFinite(Number(ph.from)),
+            )
+            .map((ph) => ({ from: Number(ph.from), name: ph.name.trim() }))
+            .sort((a, b) => a.from - b.from)
+        : [],
       notifyOnProbable: !!src.notifyOnProbable,
       ignoreAntiKnitter: src.ignoreAntiKnitter !== false,
       showProbableProgram: !!src.showProbableProgram,
@@ -361,6 +377,7 @@ class WashdataAdapter extends utils.Adapter {
           instantConfirmThreshold: deviceCfg.instantConfirmThreshold ?? 92,
           matchThreshold: deviceCfg.matchThreshold ?? 55,
           ignoreAntiKnitter: deviceCfg.ignoreAntiKnitter,
+          phases: deviceCfg.phases,
           showProbableProgram: deviceCfg.showProbableProgram,
         },
         {

@@ -1,4 +1,5 @@
 {
+  "running": { "emoji": "⚙️", "en": "Running", "de": "Läuft", "ru": "Работает", "pt": "Em execução", "nl": "Actief", "fr": "En marche", "it": "In funzione", "es": "En marcha", "pl": "Pracuje", "uk": "Працює", "zh-cn": "运行中" },
   "heating": { "emoji": "🔥", "en": "Heating", "de": "Aufheizen", "ru": "Нагрев", "pt": "Aquecendo", "nl": "Verwarmen", "fr": "Chauffe", "it": "Riscaldamento", "es": "Calentando", "pl": "Podgrzewanie", "uk": "Нагрівання", "zh-cn": "加热" },
   "washing": { "emoji": "🫧", "en": "Washing", "de": "Wäscht", "ru": "Стирка", "pt": "Lavando", "nl": "Wast", "fr": "Lavage", "it": "Lavaggio", "es": "Lavando", "pl": "Pranie", "uk": "Прання", "zh-cn": "洗涤" },
   "rinsing": { "emoji": "💧", "en": "Rinsing", "de": "Spült", "ru": "Полоскание", "pt": "Enxaguando", "nl": "Spoelt", "fr": "Rinçage", "it": "Risciacquo", "es": "Aclarando", "pl": "Płukanie", "uk": "Полоскання", "zh-cn": "漂洗" },
