@@ -2,6 +2,14 @@
 
 Older versions, moved out of README.md. The README keeps the latest 7.
 
+### 0.6.0 (2026-11-13)
+- BREAKING: requires ioBroker.admin 8 or newer
+- Changed: admin tab rebuilt with React 19 by [GermanBluefox](https://github.com/GermanBluefox) ([#65](https://github.com/backfisch88/ioBroker.laundrylens/pull/65)); follows the Admin theme, duotone icons, phone layout
+- Fix: dishwasher heating detected from 800 W (by GermanBluefox, [#66](https://github.com/backfisch88/ioBroker.laundrylens/pull/66))
+- Fix: renamed device kept the old name in its channel object (by GermanBluefox, [#66](https://github.com/backfisch88/ioBroker.laundrylens/pull/66))
+- Fix: `lastCycle` and `lastCycleProgram` after a correction (by GermanBluefox, [#66](https://github.com/backfisch88/ioBroker.laundrylens/pull/66))
+- Fix: some admin tab messages were always German
+
 ### 0.5.0 (2026-11-12)
 - New: light/dark theme in the admin tab
 - Changed: SVG icons instead of emoji, new adapter icon

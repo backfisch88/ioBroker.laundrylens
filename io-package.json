@@ -1,8 +1,21 @@
 {
     "common": {
         "name": "laundrylens",
-        "version": "0.7.5",
+        "version": "0.8.0",
         "news": {
+            "0.8.0": {
+                "en": "New: own phases for the device type Other. New: optional switch-off data point per device, set to false when a cycle ends.",
+                "de": "Neu: eigene Phasen für den Gerätetyp Sonstige. Neu: optionaler Ausschalt-Datenpunkt pro Gerät, wird bei Zyklusende auf false gesetzt.",
+                "ru": "Новое: собственные фазы для типа устройства «Другое». Новое: необязательная точка данных для выключения, устанавливается в false по окончании цикла.",
+                "pt": "Novo: fases próprias para o tipo de dispositivo Outro. Novo: ponto de dados de desligamento opcional por dispositivo, definido como false no fim de um ciclo.",
+                "nl": "Nieuw: eigen fasen voor het apparaattype Overig. Nieuw: optioneel datapunt voor uitschakelen per apparaat, op false gezet als een cyclus eindigt.",
+                "fr": "Nouveau : phases personnalisées pour le type d'appareil Autre. Nouveau : point de données d'extinction facultatif par appareil, mis à false à la fin d'un cycle.",
+                "it": "Novità: fasi personalizzate per il tipo di dispositivo Altro. Novità: punto dati di spegnimento facoltativo per dispositivo, impostato su false alla fine di un ciclo.",
+                "es": "Nuevo: fases propias para el tipo de dispositivo Otro. Nuevo: punto de datos de apagado opcional por dispositivo, se pone en false al terminar un ciclo.",
+                "pl": "Nowe: własne fazy dla typu urządzenia Inne. Nowe: opcjonalny punkt danych wyłączenia dla urządzenia, ustawiany na false po zakończeniu cyklu.",
+                "uk": "Нове: власні фази для типу пристрою «Інше». Нове: необов'язкова точка даних вимкнення для пристрою, встановлюється в false після завершення циклу.",
+                "zh-cn": "新增：设备类型“其他”可自定义阶段。新增：每个设备可选的关闭数据点，周期结束时设置为 false。"
+            },
             "0.7.5": {
                 "en": "Fix: backups now include the learned programs, cycle history and notification settings. New: export and import include the notification settings.",
                 "de": "Fix: Backups enthalten jetzt die gelernten Programme, die Zyklus-Historie und die Benachrichtigungen. Neu: Export und Import enthalten die Benachrichtigungen.",
@@ -80,19 +93,6 @@
                 "pl": "BREAKING: wymaga ioBroker.admin 8 lub nowszego. Karta administracyjna przebudowana w React 19. Poprawki: fazy zmywarki, zmienione nazwy urządzeń, ostatni cykl po korekcie.",
                 "uk": "BREAKING: потрібен ioBroker.admin 8 або новіший. Вкладку адміністратора перебудовано на React 19. Виправлення: фази посудомийної машини, перейменовані пристрої, останній цикл після корекції.",
                 "zh-cn": "BREAKING：需要 ioBroker.admin 8 或更高版本。管理标签页已用 React 19 重写。修复：洗碗机阶段、重命名的设备、更正后的最后一个周期。"
-            },
-            "0.5.0": {
-                "en": "New: light/dark theme (follows ioBroker Admin), SVG icons instead of emoji, transparent adapter icon, better mobile tables.",
-                "de": "Neu: Hell/Dunkel-Design (folgt dem ioBroker-Admin), SVG-Icons statt Emoji, transparentes Adapter-Icon, bessere Tabellen auf dem Handy.",
-                "ru": "Новое: светлая/тёмная тема (как в ioBroker Admin), SVG-иконки вместо эмодзи, прозрачная иконка адаптера, улучшенные таблицы на телефоне.",
-                "pt": "Novo: tema claro/escuro (segue o ioBroker Admin), ícones SVG em vez de emoji, ícone do adaptador transparente, tabelas melhores no telemóvel.",
-                "nl": "Nieuw: licht/donker thema (volgt ioBroker Admin), SVG-iconen i.p.v. emoji, transparant adapter-icoon, betere tabellen op mobiel.",
-                "fr": "Nouveau : thème clair/sombre (suit ioBroker Admin), icônes SVG au lieu d'emoji, icône d'adaptateur transparente, meilleurs tableaux sur mobile.",
-                "it": "Novità: tema chiaro/scuro (segue ioBroker Admin), icone SVG al posto delle emoji, icona dell'adattatore trasparente, tabelle migliori su mobile.",
-                "es": "Nuevo: tema claro/oscuro (sigue ioBroker Admin), iconos SVG en lugar de emoji, icono del adaptador transparente, mejores tablas en móvil.",
-                "pl": "Nowe: jasny/ciemny motyw (zgodny z ioBroker Admin), ikony SVG zamiast emoji, przezroczysta ikona adaptera, lepsze tabele na telefonie.",
-                "uk": "Нове: світла/темна тема (як в ioBroker Admin), SVG-іконки замість емодзі, прозора іконка адаптера, кращі таблиці на телефоні.",
-                "zh-cn": "新增：浅色/深色主题（跟随 ioBroker Admin）、SVG 图标取代表情符号、透明适配器图标、改进手机端表格。"
             }
         },
         "titleLang": {
