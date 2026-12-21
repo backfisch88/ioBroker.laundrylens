@@ -16,7 +16,7 @@
         "@iobroker/dm-widgets": "^2.0.1",
         "@iobroker/gui-components": "^10.4.15",
         "@iobroker/type-detector": "^6.2.0",
-        "@iobroker/types": "^7.2.5",
+        "@iobroker/types": "^8.0.0",
         "@module-federation/vite": "^1.26.0",
         "@mui/icons-material": "^9.6.0",
         "@mui/material": "^9.5.0",
